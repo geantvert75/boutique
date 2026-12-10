@@ -18,7 +18,7 @@ const REGLAGES = {
   musique: "",
 
   // Le message qui défile sous la bannière
-  annonce: "Aucun paiement en ligne tout ce passe avec notre équipe ( paiement sécurisé) ",
+  annonce: "-10€ sur toutes les nouvelles commandes !! ; Aucun paiement en ligne  ",
 
   // Début du numéro de commande (ex : GV-4821)
   prefixeCommande: "GV",
@@ -114,7 +114,7 @@ titreCouleurs: "Variété",
     titreStockages: "TARIFS",
     stockages: [
       { nom: "6G", prix: 60 },
-      { nom: "12G", prix: 110 },
+      { nom: "12G", prix: 100 },
       { nom: "25G", prix: 200 },
    ],},
 
@@ -131,7 +131,7 @@ titreCouleurs: "Variété",
     titreStockages: "TARIFS",
     stockages: [
       { nom: "4.5G", prix: 60 },
-      { nom: "10G", prix: 120 },
+      { nom: "9G", prix: 100 },
       { nom: "20G", prix: 200 },
    ],},
 
