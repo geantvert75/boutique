@@ -4,7 +4,7 @@
 
 const REGLAGES = {
   nomEntreprise: "GeantVert75",
-  telegram: "FullSecuFr",        // ton @ Telegram, SANS le @
+  telegram: "haddock_pc75",        // ton @ Telegram, SANS le @
   devise: "€",
 
   // Bannière du haut : image, GIF ou vidéo (.mp4) rangée dans "photos".
