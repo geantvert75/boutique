@@ -247,13 +247,13 @@
   /* ===== FOND RÉALISTE : le décor du flyer, animé ===== */
   #paris,.nebuleuse,.lunePage{display:none!important}
   .fondFlyer{position:fixed;inset:-4%;z-index:-1;pointer-events:none;background-size:130% auto;background-position:center 100%;
-    filter:brightness(.62) saturate(1.15) blur(1.2px);animation:camera 38s ease-in-out infinite alternate;will-change:transform}
+    filter:brightness(.62) saturate(1.15) blur(1.2px)}
   @keyframes camera{0%{transform:scale(1.02) translate(0,0)}50%{transform:scale(1.07) translate(-1.2%,-.8%)}100%{transform:scale(1.04) translate(1%,.6%)}}
   .voileFond{position:fixed;inset:0;z-index:-1;pointer-events:none;
     background:linear-gradient(180deg,rgba(6,10,46,.55) 0%,rgba(6,10,46,.18) 35%,rgba(6,10,46,.15) 60%,rgba(6,10,46,.55) 100%),radial-gradient(ellipse at 50% 50%,transparent 55%,rgba(2,4,24,.6) 100%)}
   .brumeFond{position:fixed;left:-30%;width:160%;bottom:-5vh;height:30vh;z-index:-1;pointer-events:none;
     background:radial-gradient(ellipse 45% 55% at 30% 60%,rgba(170,140,255,.18),transparent 70%),radial-gradient(ellipse 40% 50% at 75% 50%,rgba(120,180,255,.14),transparent 70%);
-    filter:blur(10px);animation:brumeF 28s ease-in-out infinite alternate}
+    filter:blur(10px)}
   @keyframes brumeF{to{transform:translateX(10%)}}
   #ciel{-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 40%,transparent 72%);mask-image:linear-gradient(180deg,#000 0%,#000 40%,transparent 72%)}
   #eau{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none}
@@ -883,7 +883,7 @@ if (R.musique) {
     }
     requestAnimationFrame(anim);
   }
-  init(); addEventListener("resize", init); requestAnimationFrame(anim);
+  init(); addEventListener("resize", init);
 })();
 
 afficher(); majPanier();
