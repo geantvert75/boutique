@@ -4,7 +4,7 @@
 
 const REGLAGES = {
   nomEntreprise: "GeantVert75",
-  telegram: "haddock_pc75",        // ton @ Telegram, SANS le @
+  telegram: "SAVgeantvert75",        // ton @ Telegram, SANS le @
   devise: "€",
 
   // Bannière du haut : image, GIF ou vidéo (.mp4) rangée dans "photos".
@@ -28,7 +28,7 @@ const REGLAGES = {
 
   // Onglet SAV (le casque dans la barre du bas)
   sav: {
-    telegram: "FullSecuFr",               // compte Telegram du SAV, SANS le @
+    telegram: "GV75_PC",               // compte Telegram du SAV, SANS le @
     horaires: "7J/7J, 24H/24H",
     message: "Un problème avec ta commande ou le site ? Écris-nous sur Telegram, on règle ça rapidement.",
   },
